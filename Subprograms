@@ -1,0 +1,12 @@
+def menu():
+    print("Career mode")
+    print("Tournament mode")
+    print("Online mode")
+menu()
+----------------------------------------------------------
+def menu():
+    print("Domination")
+    print("Team Deathmatch")
+    print("Headquarters")
+    q= int(input("1,2 or 3?"))
+menu()
