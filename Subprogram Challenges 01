@@ -59,3 +59,38 @@ def MINECRAFT():
             print(" exiting...")
 MINECRAFT()
 ---------------------------------------
+def SPERO():
+    print("1) Think Big")
+    print("2) Think Bigger")
+    print("3) Winning")
+    print("4) Winner")
+    print("5) Exit")
+    ask = int(input("num"))
+    if ask >= 6:
+        print("invalid choics")
+        ask = int(input("num"))
+    if ask == 1:
+        thinkbig()
+    if ask == 2:
+        thinkbigger()
+    if ask == 3:
+        winning()
+    if ask == 4:
+        winner()
+    if ask == 5:
+        print("Bye")
+
+
+def thinkbig():
+    print("Think Big chosen")
+def thinkbigger():
+        print("Think Bigger chosen")
+
+def winning():
+        print("Winning chosen")
+
+def winner():
+            print("Winner chosen")
+
+SPERO()
+-----------------------------------------------------
